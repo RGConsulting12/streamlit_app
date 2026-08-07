@@ -1,0 +1,11 @@
+# Air-gapped assistant dependencies
+streamlit>=1.32
+requests>=2.31
+fastapi>=0.110
+uvicorn>=0.27
+pydantic>=2.6
+python-docx>=1.1
+pypdf>=4.0
+
+# Optional for legacy .doc extraction (system packages):
+# antiword or catdoc

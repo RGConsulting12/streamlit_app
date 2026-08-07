@@ -1,0 +1,7 @@
+{
+  "preferences": {
+    "test_key": "test_val",
+    "smoke_test_key": "smoke_test_val"
+  },
+  "conversation_summaries": []
+}
